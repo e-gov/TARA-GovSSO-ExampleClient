@@ -81,7 +81,9 @@ public class TaraSecurityConfiguration {
                                 pathPattern("/webjars/**"),
                                 pathPattern("/scripts/**"),
                                 pathPattern("/styles/**"),
-                                pathPattern("/actuator/**"))
+                                pathPattern("/actuator/**"),
+                                pathPattern("/livez"),
+                                pathPattern("/readyz"))
                             .permitAll()
                         .anyRequest()
                             .authenticated())

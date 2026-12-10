@@ -93,7 +93,9 @@ public class GovssoSecurityConfiguration {
                                 pathPattern("/webjars/**"),
                                 pathPattern("/scripts/**"),
                                 pathPattern("/styles/**"),
-                                pathPattern("/actuator/**"))
+                                pathPattern("/actuator/**"),
+                                pathPattern("/livez"),
+                                pathPattern("/readyz"))
                             .permitAll()
                         .requestMatchers(OidcBackChannelLogoutFilter.REQUEST_MATCHER)
                             .permitAll()
