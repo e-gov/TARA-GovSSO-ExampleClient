@@ -16,9 +16,9 @@ study purposes and it cannot be used out of the box in production.**
 **For TARA** demonstration and testing purposes, there are two publicly accessible deployments
 of [example clients integrated with `tara-test.ria.ee`](https://e-gov.github.io/TARA-Doku/Demo):
 
-* [https://tara-demo-client-publicsector.id.ee/](https://tara-demo-client-publicsector.id.ee/) - registered as a public
+* [https://tara-client-publicsector.demo.id.ee/](https://tara-client-publicsector.demo.id.ee/) - registered as a public
   sector client (TARA offers all authentication methods);
-* [https://tara-demo-client-privatesector.id.ee/](https://tara-demo-client-privatesector.id.ee/) - registered as a
+* [https://tara-client-privatesector.demo.id.ee/](https://tara-client-privatesector.demo.id.ee/) - registered as a
   private sector
   client ([TARA offers a subset of authentication methods](https://e-gov.github.io/TARA-Doku/TechnicalSpecification#9-private-sector-client-specifications)).
 
@@ -28,8 +28,8 @@ information.
 **For GovSSO** demonstration and testing purposes, there are two publicly accessible deployments
 of [example clients integrated with `govsso-demo.ria.ee`](https://e-gov.github.io/GOVSSO/Demo):
 
-* [https://govsso-demo-client-a.id.ee/](https://govsso-demo-client-a.id.ee/)
-* [https://govsso-demo-client-b.id.ee/](https://govsso-demo-client-b.id.ee/)
+* [https://govsso-client-a.demo.id.ee/](https://govsso-client-a.demo.id.ee/)
+* [https://govsso-client-b.demo.id.ee/](https://govsso-client-b.demo.id.ee/)
 
 Example client in GovSSO mode can also be used with GovSSO mock. Visit https://github.com/e-gov/GovSSO-Mock for more
 information.
